@@ -1,0 +1,11 @@
+/* Import Tailwind CSS directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* You can add any global base styles here if needed */
+body {
+  font-family: 'Inter', sans-serif;
+  /* Added a fallback background color for dark mode */
+  @apply bg-white dark:bg-gray-950;
+}
